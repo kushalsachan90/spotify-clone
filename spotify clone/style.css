@@ -1,0 +1,333 @@
+ *{
+    margin: 0;
+    padding:0;
+   
+ }
+ html,body{
+    background-color: black;
+    height:100%;
+    /* overflow: scroll; */
+ }
+
+@import url('https://fonts.googleapis.com/css2?family=Martel+Sans:wght@200;300;400;600;700;800;900&family=Mozilla+Headline:wght@200..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+.left{
+  
+    background-color: black;
+display:flex;
+width:100%;
+
+
+}
+
+
+.logo{
+    filter:invert(1);
+
+     width:45px
+}
+.img-icon{
+ 
+    width: 25px;
+    filter:invert(1);
+   
+}
+
+input{
+
+position: absolute;
+all:unset;
+display:block;
+
+ /* border:2px solid#e0e0e039; */
+background-color:#e0e0e039 ;
+border-radius: 20px;
+width:30vw;
+height:6vh;
+text-align: center;
+margin-left:-26px;
+transition:all 0.2s ease-in-out;
+}
+input::placeholder{
+color:rgb(184, 184, 184);
+font-size: 20px;
+font-family: 'Roboto';
+word-spacing: 2px;
+}
+
+input:hover{
+    
+background-color: rgb(79, 78, 78);
+box-shadow: 0 0 0 1px rgba(233, 232, 232, 0.8);
+}
+
+
+.search
+{
+ position:relative;
+
+ left:30px;
+ height: 25px;
+ width:25px;
+ background-color: #e0e0e0de;
+ -webkit-mask: url("search.svg") no-repeat center;
+ mask:url("search.svg") no-repeat center;
+ -webkit-mask-size: contain;
+  mask-size: contain;
+  transition: background-color 0.2s ease-in-out;
+  cursor: pointer;
+
+  
+}
+
+
+.search:hover {
+  background-color: white; /* turns white on hover */
+}
+
+.invert{
+    filter:invert(1);
+}
+.home{
+    all:unset;
+    background-color:#e0e0e039;
+    border-radius:50% ;
+    width:50px;
+    height:50px;
+    display:flex;
+    align-self: flex-start;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    outline: none;
+    box-shadow: none;
+    position:relative;
+    
+    left:20px;
+    transition:all 0.3s ease-in-out
+      
+}
+.home:hover{
+        
+background-color: rgb(79, 78, 78);
+}
+
+
+
+.library{
+    position:sticky;
+    color:white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 900;
+    margin-top: 20px;
+    margin-left: 20px;
+}
+.libarary-header{
+       color: white;
+
+}
+.footer{
+    display:flex;
+    position:absolute;
+    bottom:0;
+
+  
+}
+a{
+      text-decoration:none;
+      color:grey
+
+}
+.login{
+    
+    position:relative;
+  
+    width:7vw;
+    height:60px;
+    border-radius: 220px;
+    font-size: medium;
+    font-weight: 800;
+    transition:all 0.1s ease-in-out
+}
+.login:hover{
+    background-color: rgb(227, 223, 223);
+    transform: scale(1.05);
+}
+.header{
+    position:relative;
+  
+    word-spacing: 5px;
+}
+.premium-btn,.support-btn,.download-btn{
+    all:unset;
+    color:grey;
+    background-color: black;
+    font-size: medium;
+    font-weight: 600;
+    font-family: Arial, Helvetica, sans-serif;
+    transition:all 0.2s ease-in-out;
+   position: relative;
+
+   
+
+
+}
+.install-btn,.signup-btn{
+     all:unset;
+    color:grey;
+    background-color: black;
+    font-size: medium;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 600;
+    transition:all 0.2s ease-in-out;
+}
+.install-btn:hover,.signup-btn:hover{
+        color:white;
+    transform: scale(1.02);
+}
+.install-btn{
+    position:relative;
+ 
+}
+.signup-btn{
+    position:relative;
+   
+}
+.premium-btn:hover,.support-btn:hover,.download-btn:hover{
+    color:white;
+    transform: scale(1.02);
+   
+}
+.install {
+
+    width: 20px;
+    height: 20px;
+    background-color:grey; 
+    
+    -webkit-mask: url("install.svg") no-repeat center;
+    -webkit-mask-size: contain;
+
+    mask: url("install.svg") no-repeat center;
+    mask-size: contain;
+    position:relative;
+ transition:all 0.2s ease-in-out;
+}
+.install:hover{
+    background-color: white;
+}
+.line{
+     width: 2px;            
+  height: 40px;
+    background-color: white;
+    position:relative;
+        left: 245px;
+        bottom: 75px;
+}
+p{
+    color:rgb(223, 218, 218);
+}
+.title{
+    margin:30px;
+   font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.titlecontainer{
+    display:flex;
+    width:100%;
+margin:20px;
+gap:10px;
+overflow-x: scroll;
+/*             */
+ scrollbar-width: none;   /* scroll bar gayab ho jayeg/
+/* overflow-x: scroll; */
+
+
+}
+ .card{
+    flex:0 0 auto; /* flex grow 0 flex shrink 0 and flex basis auto-> means jitni card ka size hai vahi rahega*/
+    width:200px;
+    position :relative;
+
+}
+ 
+
+ .card img{
+    border-radius:10px;
+    width:100%;
+    object-fit: contain;
+  
+} 
+.play-btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(2, 203, 2);
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  cursor: pointer;
+  opacity:0;  
+  transition:all 0.5s ease-in-out;
+}
+
+.play{
+ position :absolute;
+ left:140px;
+ bottom:45px;
+
+}
+.songlist{
+    margin-top: 50px;
+width:100%;
+}
+.songlist ul{
+    padding:5 20px;
+   font-weight: normal;
+    width:100%;
+        position:relative;
+list-style-type: decimal;
+word-wrap:break-word;
+/* white-space: normal; */
+/* overflow-wrap: break-word; */
+
+}
+.songlist ul img{
+    filter:invert(1)
+}
+.songlist ul li{
+    border:2px solid white;
+    margin:10px;
+    height:50px;
+   display: flex;
+  border-radius: 5px;;
+   justify-content: space-around;
+    align-items: center;
+    
+}
+.circle{
+    width:10px;
+    height:10px;
+    background-color: white;
+    border-radius: 10px;
+    position:relative;
+    bottom: 5px;
+
+    left:0%;
+
+    transition:left 0.5s;
+}
+.songbutton img{
+    cursor:pointer;
+}
+.songinfo{
+        margin-left: 10px;
+    
+}
+
+@media(max-width:1400px){
+    .container1{
+    background-color: red ! important;
+    }
+
+}
